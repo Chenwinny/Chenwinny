@@ -1,9 +1,8 @@
 # Hi, I'm Chen Zhiwei (chenwinny) 👋
 
-Industrial engineering student building practical automation tools —
-Excel/data workflows, web scraping, and AI-assisted utilities.
-I sell the same work as a service on Fiverr and open-source the small
-tools behind it here.
+Industrial engineering student. I build small automation tools for
+Excel/data work, web scraping and AI utilities, sell the same kind of
+work on Fiverr, and open-source the little tools behind it here.
 
 - 🌐 Site: https://mindstudio.is-a.dev
 - 🛠️ Fiverr: https://www.fiverr.com/zwinchen
